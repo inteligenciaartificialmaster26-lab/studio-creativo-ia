@@ -1,0 +1,19 @@
+# Interfaz web y servidor
+streamlit>=1.35.0,<2.0.0
+
+# Variables de entorno
+python-dotenv>=1.0.1
+
+# Supabase (Auth, PostgreSQL, Storage)
+supabase>=2.5.0
+
+# IA Generativa: Claude (Anthropic) y peticiones HTTP (Stability AI)
+anthropic>=0.34.0
+requests>=2.32.0
+Pillow>=10.3.0
+
+# Cifrado en reposo
+cryptography>=42.0.0
+
+# Pruebas automatizadas
+pytest>=8.2.0
